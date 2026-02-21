@@ -1,0 +1,47 @@
+## SLURM PROLOG ###############################################################
+##    Job ID : 449100
+##  Job Name : pipe_no_gpu.sh
+##  Nodelist : node2343
+##      CPUs : 1
+##  Mem/Node : 81920 MB
+## Directory : /oscar/data/kchellap/aiyer51/RNAmod/scimodom/RNAmodifpredictor
+##   Job Started : Fri Feb 20 20:30:14 EST 2026
+###############################################################################
+Collecting intervaltree
+  Using cached intervaltree-3.2.1-py2.py3-none-any.whl.metadata (12 kB)
+Collecting sortedcontainers (from intervaltree)
+  Using cached sortedcontainers-2.4.0-py2.py3-none-any.whl.metadata (10 kB)
+Using cached intervaltree-3.2.1-py2.py3-none-any.whl (25 kB)
+Using cached sortedcontainers-2.4.0-py2.py3-none-any.whl (29 kB)
+Installing collected packages: sortedcontainers, intervaltree
+
+Successfully installed intervaltree-3.2.1 sortedcontainers-2.4.0
+
+[notice] A new release of pip is available: 26.0 -> 26.0.1
+[notice] To update, run: pip install --upgrade pip
+Loading GTF...
+Building interval index...
+Loading cDNA sequences...
+
+Processing: IVT_RNA_derived_from_HEK293T_cells_with_GLORI_treatment_2.bedrmod
+Traceback (most recent call last):
+  File "/oscar/data/kchellap/aiyer51/RNAmod/scimodom/RNAmodifpredictor/./scimodom_to_csv.py", line 232, in <module>
+    main()
+  File "/oscar/data/kchellap/aiyer51/RNAmod/scimodom/RNAmodifpredictor/./scimodom_to_csv.py", line 225, in main
+    pd.DataFrame(molecule_rows).to_csv(out_mol, index=False)
+  File "/oscar/data/kchellap/aiyer51/RNAmod/scimodom/new-env/lib/python3.11/site-packages/pandas/util/_decorators.py", line 333, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/oscar/data/kchellap/aiyer51/RNAmod/scimodom/new-env/lib/python3.11/site-packages/pandas/core/generic.py", line 3989, in to_csv
+    return DataFrameRenderer(formatter).to_csv(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/oscar/data/kchellap/aiyer51/RNAmod/scimodom/new-env/lib/python3.11/site-packages/pandas/io/formats/format.py", line 1014, in to_csv
+    csv_formatter.save()
+  File "/oscar/data/kchellap/aiyer51/RNAmod/scimodom/new-env/lib/python3.11/site-packages/pandas/io/formats/csvs.py", line 251, in save
+    with get_handle(
+         ^^^^^^^^^^^
+  File "/oscar/data/kchellap/aiyer51/RNAmod/scimodom/new-env/lib/python3.11/site-packages/pandas/io/common.py", line 749, in get_handle
+    check_parent_directory(str(handle))
+  File "/oscar/data/kchellap/aiyer51/RNAmod/scimodom/new-env/lib/python3.11/site-packages/pandas/io/common.py", line 616, in check_parent_directory
+    raise OSError(rf"Cannot save file into a non-existent directory: '{parent}'")
+OSError: Cannot save file into a non-existent directory: 'args.out_folder'

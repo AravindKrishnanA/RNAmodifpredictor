@@ -1,0 +1,19 @@
+## SLURM PROLOG ###############################################################
+##    Job ID : 449225
+##  Job Name : pipe_no_gpu.sh
+##  Nodelist : node2343
+##      CPUs : 1
+##  Mem/Node : 81920 MB
+## Directory : /oscar/data/kchellap/aiyer51/RNAmod/scimodom/RNAmodifpredictor
+##   Job Started : Fri Feb 20 20:44:33 EST 2026
+###############################################################################
+Requirement already satisfied: intervaltree in /oscar/data/kchellap/aiyer51/RNAmod/scimodom/new-env/lib/python3.11/site-packages (3.2.1)
+Requirement already satisfied: sortedcontainers in /oscar/data/kchellap/aiyer51/RNAmod/scimodom/new-env/lib/python3.11/site-packages (from intervaltree) (2.4.0)
+
+[notice] A new release of pip is available: 26.0 -> 26.0.1
+[notice] To update, run: pip install --upgrade pip
+Loading GTF...
+Building interval index...
+Loading cDNA sequences...
+
+Processing: IVT_RNA_derived_from_HEK293T_cells_with_GLORI_treatment_1.bedrmod
